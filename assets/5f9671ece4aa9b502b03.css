@@ -410,7 +410,7 @@ body {
 html {
   background-color: #000000;
   /* stylelint-disable function-url-quotes */
-  background-image: url("/assets/c8aeebbca49f8e6929cd.webp");
+  background-image: url("https://cdn.jsdelivr.net/gh/35227187n-ship-it/xia-lin-portfolio-assets@main/assets/c8aeebbca49f8e6929cd.webp");
   /* stylelint-enable function-url-quotes */
   background-position: top left;
   background-repeat: no-repeat;
